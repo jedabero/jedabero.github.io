@@ -28,5 +28,16 @@ export const playgroundItems: PlaygroundItem[] = [
     link: 'https://debt-simulator.jedabero.me',
     external: true,
     tag: 'Demo'
+  },
+  {
+    slug: 'plan-estudios',
+    title: { es: 'Matr · Plan de estudios', en: 'Matr · Study Plan' },
+    description: {
+      es: 'Consulta tu plan de estudios y organiza tus materias.',
+      en: 'Explore your study plan and organize your courses.'
+    },
+    link: 'https://jedabero.me/PlanEstudios/',
+    external: true,
+    tag: 'Demo'
   }
 ];

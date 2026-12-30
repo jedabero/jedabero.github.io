@@ -1,9 +1,8 @@
 "use client";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardContent,
-  CardDescription,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
@@ -22,17 +21,20 @@ export default function Playground() {
                   <div className="flex items-center gap-3">
                     <div>
                       <CardTitle>{item.title.en}</CardTitle>
-                      <CardDescription>{item.description.en}</CardDescription>
                     </div>
                   </div>
                 </CardHeader>
                 <CardContent className="flex flex-col gap-4">
                   <p className="text-base text-base-muted">{item.description.en}</p>
                   <div className="pt-2">
-                    <Link href={item.link} className="inline-flex" target={item.external ? "_blank" : undefined}>
-                      <Button variant="ghost" size="md">
-                        {item.slug === "pdf-util" ? "Go to PDF Util" : "Open demo"}
-                      </Button>
+                    <Link
+                      href={item.link}
+                      className={buttonVariants({ variant: "ghost", size: "md" })}
+                      target={item.external ? "_blank" : undefined}
+                      rel={item.external ? "noopener noreferrer" : undefined}
+                      aria-label={`Open ${item.title.en}`}
+                    >
+                      {item.slug === "pdf-util" ? "Go to PDF Util" : "Open demo"}
                     </Link>
                   </div>
                 </CardContent>
