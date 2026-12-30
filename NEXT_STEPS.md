@@ -2,19 +2,25 @@
 
 Mantén este archivo actualizado al final de cada sesión. Úsalo como checklist para el siguiente bloque de trabajo.
 
+## Sesión 2026-12-29
+
+- [x] Cambiar la rama predeterminada a `main`, actualizar About y README, validar Next.js 16.5.3 con Node 24, npm ci, lint, exportación y auditoría local.
+- [x] Mantener el contenido actual por decisión del autor. Las ideas de contenido de abajo quedan para consideración futura.
+- [ ] Verificar el despliegue de Pages y el recálculo de las 70 alertas de Dependabot tras publicar el lockfile.
+- [ ] Mantener rutas en `app` y UI compartida en `components/ui`. Centralizar la selección de idioma duplicada en NavShell y lib/i18n. Probar que cambiar idioma conserve el slug del caso.
+- [ ] Agrupar proyectos, casos y diagramas en un módulo cuando se rediseñe esa sección. Validar correspondencia de slugs y traducciones durante el build.
+- [ ] Prototipar la portada personal de Graham McDonnell y los casos modulares de S25 Studio, elegidos por los cuatro modelos de entre cinco referencias de [Inspora](https://www.inspora.design/websites). Revisar móvil y escritorio en ambos idiomas antes de implementar.
+- [ ] Revisar ESLint 10 cuando eslint-plugin-react declare compatibilidad.
+
 ## Contenido y data
 
 - Completar métricas/impacto reales en `lib/data/case-studies.ts` (EKA, Chill-n-Go, Glooko, CMS & Search, Pluriza, IDI).
 - Evaluar si `domain` y `type` en proyectos/casos deben traducirse o quedarse en ES; ajustar a `{ es, en }` si se requieren en inglés.
-- Añadir selector de idioma en páginas de caso si se desea cambio directo allí.
 - Redactar contenido inicial para `app/blog` (al menos un post o placeholder descriptivo).
-- Responder las preguntas de validación (proyectos Node/NestJS recientes, secciones a eliminar, preferencia de estructura de carpetas) para alinear el contenido antes de generar código nuevo.
 - Revisar la nueva entrada `CMS & Search APIs` (Fullstack Labs) en projects/case-studies y ajustar copy si hace falta.
 
 ## Tooling y build
 
-- Configurar ESLint (el comando `npm run lint` pide setup). Decidir si usar preset Next.js (Strict/Base) o una config personalizada.
-- Considerar añadir `package-lock.json` tras `npm install` para builds reproducibles.
 - Probar `components/lang-redirect` con `navigator.language` variado (es-419, en-US, locales desconocidos) en export estático para asegurar que la redirección funciona sin loops ni 404.
 
 ## UX/UI
@@ -30,5 +36,4 @@ Mantén este archivo actualizado al final de cada sesión. Úsalo como checklist
 
 ## Deploy
 
-- Confirmar que `pages.yml` despliega correctamente a `gh-pages` raíz (CNAME `jedabero.me` en `public/`).
 - Verificar redirección `/ -> /es`/`/en` en GitHub Pages (static export).

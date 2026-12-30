@@ -2,7 +2,6 @@
 
 import type { Locale } from '@/lib/i18n';
 import { cn } from '@/lib/utils';
-import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 
 const STORAGE_KEY = 'preferred-lang';
@@ -18,15 +17,9 @@ type Props = {
 
 export function LangSwitcher({ current, className }: Props) {
   const router = useRouter();
-  const [active, setActive] = useState<Locale>(current);
-
-  useEffect(() => {
-    setActive(current);
-  }, [current]);
 
   function handleChange(locale: Locale) {
-    if (locale === active) return;
-    setActive(locale);
+    if (locale === current) return;
     localStorage.setItem(STORAGE_KEY, locale);
     router.push(pathForLocale(locale));
   }
@@ -40,11 +33,11 @@ export function LangSwitcher({ current, className }: Props) {
           onClick={() => handleChange(locale)}
           className={cn(
             'px-2 py-1 text-xs rounded-full transition-colors',
-            active === locale
+            current === locale
               ? 'bg-accent-mint/20 text-accent-mint'
               : 'text-base-muted hover:text-base-text'
           )}
-          aria-pressed={active === locale}
+          aria-pressed={current === locale}
         >
           {locale.toUpperCase()}
         </button>

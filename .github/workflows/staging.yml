@@ -1,45 +1,21 @@
+name: Validate static site
+
 on:
   pull_request:
-    branches:
-    - master
+    branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
   build:
-    name: Build
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
-
-      - name: Install deps
-        run: npm ci
-
-      - name: Vite Build
-        run: npm run build
-
-      - name: Upload build files
-        uses: actions/upload-artifact@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
-          name: dist-files
-          path: ./dist
-  
-  deploy:
-    name: Deploy
-    needs: build
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Download dist files
-        uses: actions/download-artifact@v4
-        with:
-          name: dist-files
-          path: ./dist
-
-      - name: Deploy to Github Pages
-        uses: actions/deploy-pages@v4
-        with:
-          artifact_name: dist-files
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build

@@ -3,7 +3,6 @@ import { Architecture } from "@/components/sections/architecture";
 import { Contact } from "@/components/sections/contact";
 import { Hero } from "@/components/sections/hero";
 import { Projects } from "@/components/sections/projects";
-import { Navbar } from "@/components/sections/navbar";
 import { getDictionary, type Locale } from "@/lib/i18n";
 import { notFound } from "next/navigation";
 import { LangRedirect } from "@/components/lang-redirect";
