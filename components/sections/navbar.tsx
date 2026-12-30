@@ -1,27 +1,35 @@
-import Link from "next/link";
-import type { NavContent, Locale } from "@/lib/i18n";
-import { LangSwitcher } from "@/components/lang-switcher";
+'use client';
 
-type Props = {
-  content: NavContent;
-  currentLocale: Locale;
-};
+import Link from 'next/link';
+import { Menu, X } from 'lucide-react';
+import { useState } from 'react';
+import type { NavContent, Locale } from '@/lib/i18n';
+import { LangSwitcher } from '@/components/lang-switcher';
 
-export function Navbar({ content, currentLocale }: Props) {
+export function Navbar({ content, currentLocale }: { content: NavContent; currentLocale: Locale }) {
+  const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-20 bg-base-bg/70 backdrop-blur-md border-b border-white/10">
-      <div className="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
-        <Link href="#hero" className="text-base-text font-semibold font-display">
+    <header className="masthead" onKeyDown={event => {
+      if (event.key === 'Escape') setOpen(false);
+    }}>
+      <div className="wrap flex items-center gap-5">
+        <Link href={`/${currentLocale}#hero`} onClick={() => setOpen(false)}
+          className="mr-auto flex gap-2 items-center text-2xl font-display font-bold tracking-tighter">
+          <svg width="36" height="28" viewBox="0 0 36 28" fill="currentColor" className="text-accent-mint" aria-hidden>
+            <path d="M0 12 4 5l4 7zM0 23l4-7 4 7zM9 23 20 4h5L14 23zm10 0L30 4h5L24 23z" />
+          </svg>
           {content.brand}
         </Link>
-        <nav className="flex items-center gap-4 text-sm text-base-muted">
-          {content.links.map((link) => (
-            <Link key={link.href} href={link.href} className="hover:text-base-text transition-colors">
-              {link.label}
-            </Link>
+        <nav id="links" data-open={open}>
+          {content.links.map(link => (
+            <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}</Link>
           ))}
-          <LangSwitcher current={currentLocale} />
         </nav>
+        <LangSwitcher current={currentLocale} />
+        <button className="md:hidden" aria-controls="links" aria-expanded={open}
+          aria-label={currentLocale === 'es' ? 'Menú' : 'Menu'} onClick={() => setOpen(!open)}>
+          {open ? <X /> : <Menu />}
+        </button>
       </div>
     </header>
   );

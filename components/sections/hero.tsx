@@ -1,36 +1,26 @@
-import { Button } from '@/components/ui/button';
+import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import type { SectionContent } from '@/lib/i18n';
-import Link from 'next/link';
 
-type Props = {
-  content: SectionContent;
-};
+import { Knot } from '@/components/knot';
 
-export function Hero({ content }: Props) {
+export function Hero({ content, greeting, english }: { content: SectionContent; greeting: string; english: boolean }) {
   return (
-    <section id="hero" className="py-16 md:py-20">
-      <div className="max-w-5xl mx-auto px-4 flex flex-col gap-6">
-        {content.eyebrow ? (
-          <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-base-muted">
-            <span className="h-2 w-2 rounded-full bg-accent-mint" aria-hidden />
-            {content.eyebrow}
-          </div>
-        ) : null}
-        <h1 className="text-4xl md:text-5xl font-semibold font-display text-base-text">{content.title}</h1>
-        {content.description ? <p className="text-lg text-base-muted max-w-3xl">{content.description}</p> : null}
-        <div className="flex flex-wrap gap-4">
-          <Link href="#contact" className="inline-flex">
-            <Button size="lg">{content.ctaPrimary}</Button>
-          </Link>
-          {content.ctaSecondary ? (
-            <Link href="/cv.pdf" className="inline-flex">
-              <Button variant="outline" size="lg">
-                {content.ctaSecondary}
-              </Button>
-            </Link>
-          ) : null}
+    <section id="hero" className="wrap intro">
+      <div>
+        <p className="flex items-center gap-3 text-lg font-medium">
+          <span className="size-2 rounded-full bg-accent-mint" aria-hidden />
+          {greeting}
+        </p>
+        <h1 className="font-display">Full Stack<br />Engineer<span className="text-accent-mint">.</span></h1>
+        <p className="intro-copy">{content.description}</p>
+        <div className="mt-8 flex flex-wrap items-center gap-7">
+          <a className="talk" href="#contact">{content.ctaPrimary} <ArrowUpRight size={19} /></a>
+          <a href="#projects" className="flex items-center gap-2 text-sm font-semibold hover:text-accent-mint">
+            {english ? "View projects" : "Ver proyectos"} <ArrowDown size={16} />
+          </a>
         </div>
       </div>
+      <Knot english={english} />
     </section>
   );
 }

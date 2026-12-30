@@ -32,7 +32,6 @@ export function About({ content }: Props) {
               width={240}
               height={240}
               className="relative h-48 w-48 md:h-56 md:w-56 rounded-2xl object-cover ring-2 ring-white/10 shadow-lg shadow-black/30"
-              priority
             />
           </div>
           <div className="flex flex-wrap gap-2">

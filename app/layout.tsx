@@ -28,7 +28,7 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body
-        className={`${display.variable} ${body.variable} font-body bg-page-gradient bg-base-bg text-base-text`}
+        className={`${display.variable} ${body.variable} font-body bg-base-bg text-base-text`}
       >
         <Script
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3740467952996532"

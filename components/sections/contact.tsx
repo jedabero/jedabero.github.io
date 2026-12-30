@@ -1,3 +1,4 @@
+import { Penrose } from "@/components/penrose";
 import { buttonVariants } from '@/components/ui/button';
 import type { ContactContent } from '@/lib/i18n';
 import { cn } from '@/lib/utils';
@@ -11,14 +12,17 @@ const socials = [
 
 type Props = {
   content: ContactContent;
+  availability?: string;
 };
 
-export function Contact({ content }: Props) {
+export function Contact({ content, availability }: Props) {
   return (
-    <section id="contact" className="py-16 md:py-20">
-      <div className="max-w-5xl mx-auto px-4 space-y-6">
+    <footer id="contact" className="py-16 md:py-20">
+      <div className="wrap grid items-center gap-10 md:grid-cols-[1fr_auto]">
+        <div className="space-y-6">
         <div className="space-y-2">
           <p className="text-sm uppercase tracking-[0.2em] text-base-muted">{content.eyebrow ?? ''}</p>
+          <p className="text-accent-mint">{availability}</p>
           <h2 className="text-3xl font-semibold text-base-text font-display">{content.title}</h2>
           <p className="text-base text-base-muted max-w-3xl">{content.description}</p>
         </div>
@@ -39,6 +43,8 @@ export function Contact({ content }: Props) {
           })}
         </div>
       </div>
-    </section>
+        <Penrose />
+      </div>
+    </footer>
   );
 }

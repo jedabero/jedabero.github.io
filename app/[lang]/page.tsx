@@ -27,12 +27,12 @@ export default async function LangPage({
   return (
     <main className="min-h-screen">
       <LangRedirect currentLocale={lang} />
-      <div className="bg-page-gradient bg-grid">
-        <Hero content={dict.hero} />
-        <About content={dict.about} />
+      <div className="portfolio">
+        <Hero content={dict.hero} greeting={dict.about.title} english={lang === "en"} />
         <Projects content={dict.projects} locale={lang} />
+        <About content={dict.about} />
         <Architecture content={dict.architecture} />
-        <Contact content={dict.contact} />
+        <Contact content={dict.contact} availability={dict.hero.eyebrow} />
       </div>
     </main>
   );

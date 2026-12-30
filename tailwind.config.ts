@@ -10,22 +10,19 @@ const config: Config = {
     extend: {
       colors: {
         base: {
-          bg: '#0b1021',
-          surface: '#10172b',
-          text: '#e4e7f5',
-          muted: '#9aa0c2'
+          bg: '#101211',
+          surface: '#191c1a',
+          text: '#f5f5ef',
+          muted: '#b3b8b4'
         },
         accent: {
-          mint: '#5fe3c0',
+          mint: '#87f5c8',
           blue: '#7aa2ff'
         }
       },
       fontFamily: {
         display: ['var(--font-display)', 'sans-serif'],
         body: ['var(--font-body)', 'sans-serif']
-      },
-      backgroundImage: {
-        'page-gradient': 'radial-gradient(circle at 20% 20%, rgba(95, 227, 192, 0.08), transparent 35%), radial-gradient(circle at 80% 20%, rgba(122, 162, 255, 0.08), transparent 35%), radial-gradient(circle at 50% 80%, rgba(95, 227, 192, 0.06), transparent 35%)'
       },
       borderRadius: {
         xl: '1rem'

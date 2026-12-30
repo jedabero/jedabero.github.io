@@ -2,13 +2,10 @@
 
 import type { Locale } from '@/lib/i18n';
 import { cn } from '@/lib/utils';
-import { useRouter } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 
 const STORAGE_KEY = 'preferred-lang';
 
-function pathForLocale(locale: Locale): string {
-  return `/${locale}`;
-}
 
 type Props = {
   current: Locale;
@@ -17,11 +14,13 @@ type Props = {
 
 export function LangSwitcher({ current, className }: Props) {
   const router = useRouter();
+  const pathname = usePathname();
 
   function handleChange(locale: Locale) {
     if (locale === current) return;
     localStorage.setItem(STORAGE_KEY, locale);
-    router.push(pathForLocale(locale));
+    const suffix = pathname.startsWith(`/${current}/`) ? pathname.slice(3) : "";
+    router.push(`/${locale}${suffix}${window.location.hash}`);
   }
 
   return (
