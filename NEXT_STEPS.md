@@ -6,7 +6,7 @@ Mantén este archivo actualizado al final de cada sesión. Úsalo como checklist
 
 - [x] Cambiar la rama predeterminada a `main`, actualizar About y README, validar Next.js 16.5.3 con Node 24, npm ci, lint, exportación y auditoría local.
 - [x] Mantener el contenido actual por decisión del autor. Las ideas de contenido de abajo quedan para consideración futura.
-- [ ] Verificar el despliegue de Pages y el recálculo de las 70 alertas de Dependabot tras publicar el lockfile.
+- [x] Despliegue de Pages verificado (HTTP 200 en inglés). Dependabot pasó de 70 alertas abiertas a 0.
 - [ ] Mantener rutas en `app` y UI compartida en `components/ui`. Centralizar la selección de idioma duplicada en NavShell y lib/i18n. Probar que cambiar idioma conserve el slug del caso.
 - [ ] Agrupar proyectos, casos y diagramas en un módulo cuando se rediseñe esa sección. Validar correspondencia de slugs y traducciones durante el build.
 - [ ] Prototipar la portada personal de Graham McDonnell y los casos modulares de S25 Studio, elegidos por los cuatro modelos de entre cinco referencias de [Inspora](https://www.inspora.design/websites). Revisar móvil y escritorio en ambos idiomas antes de implementar.
