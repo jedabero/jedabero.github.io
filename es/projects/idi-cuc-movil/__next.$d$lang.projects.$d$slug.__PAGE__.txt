@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/_next/static/chunks/2o6mkrcvhukzy.js"
+4:I[79520,["$2","$3"],""]
+5:I[9400,["$2","$3"],"NavShell"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+:HL["/_next/static/chunks/2o8nykdss2a5m.css","style"]
+9:X
+c:X
+c:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen py-16 md:py-20","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 space-y-8","children":[["$","div",null,{"className":"flex items-center gap-3","children":[["$","svg",null,{"width":40,"height":40,"viewBox":"0 0 64 64","role":"img","aria-label":"Fundación IDI","children":[["$","rect",null,{"x":"10","y":"10","width":"44","height":"44","rx":"8","fill":"none","stroke":"#7aa2ff","strokeWidth":"4"}],["$","path",null,{"d":"M18 46c4-8 8-12 14-12s10 4 14 12","fill":"none","stroke":"#5fe3c0","strokeWidth":"4"}],["$","circle",null,{"cx":"32","cy":"26","r":"6","fill":"#5fe3c0"}]]}],["$","div",null,{"children":[["$","p",null,{"className":"text-sm text-base-muted uppercase tracking-[0.2em]","children":"Fundación IDI"}],["$","h1",null,{"className":"text-3xl font-semibold font-display text-base-text","children":"CUC Móvil"}]]}]]}],["$","div",null,{"className":"flex flex-wrap gap-2","children":[["$","span",null,{"className":"inline-flex items-center rounded-full px-3 py-1 text-xs bg-accent-blue/15 text-accent-blue border border-accent-blue/30","children":"Educación / Campus"}],[["$","span","Java (Android)",{"className":"inline-flex items-center rounded-full px-3 py-1 text-xs bg-accent-mint/15 text-accent-mint border border-accent-mint/30","children":["Frontend: ","Java (Android)"]}]],[["$","span","CodeIgniter",{"className":"inline-flex items-center rounded-full px-3 py-1 text-xs bg-accent-mint/15 text-accent-mint border border-accent-mint/30","children":["Backend: ","CodeIgniter"]}]],[["$","span","CI/CD",{"className":"inline-flex items-center rounded-full px-3 py-1 text-xs bg-white/5 text-base-text border border-white/10","children":"CI/CD"}]]]}],["$","div",null,{"className":"rounded-xl border border-white/10 bg-base-surface/80 backdrop-blur-sm shadow-lg shadow-black/20","children":[["$","div",null,{"className":"px-5 pt-5","children":["$","h3",null,{"className":"text-lg font-semibold text-base-text","children":"Detalles"}]}],"$L12"]}]]}]}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$9"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"idi-cuc-movil","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@10","v":"$c","s":"$9"},"c":"$Q11"}]]
+d:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":{"n":"lang","t":"d","k":"es","s":["blog","pdf-util","playground"]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2o8nykdss2a5m.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2o6mkrcvhukzy.js","async":true}]],["$","html",null,{"lang":"es","children":["$","body",null,{"className":"Rhx65a_variable _4o_jnq_variable font-body bg-page-gradient bg-base-bg text-base-text","children":[["$","$L4",null,{"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3740467952996532","crossOrigin":"anonymous"}],["$","$L5",null,{}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Jedabero | Full Stack Engineer"}],["$","meta","1",{"name":"description","content":"Portafolio enfocado en React, React Native, Node/Nest/Express y PostgreSQL. Casos de estudio privados."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"u":"$@1c","b":"6-po0vDFkf2Q0QWlhVocD"}
+1d:"/_next/static/chunks/3iq-jh1qmz05s.js"
+1e:I[27341,["$2","$3","$1d"],"Tabs"]
+1f:I[97367,["$2","$3"],"OutletBoundary"]
+12:["$","div",null,{"className":"px-5 pb-5","children":["$","$L1e",null,{"tabs":[{"id":"context","label":"Contexto","content":"Actualizar app móvil de la universidad para notificaciones, guía de campus, notas y horarios."},{"id":"solution","label":"Solución","content":"Actualización de la app a Android 6.0; mantenimiento de integración con API CodeIgniter para datos académicos."},{"id":"impact","label":"Impacto","content":["$","ul",null,{"className":"list-disc pl-4 space-y-1","children":[["$","li","compatibilidad con versiones recientes de Android",{"children":"compatibilidad con versiones recientes de Android"}],["$","li","reducción de crashes/reportes",{"children":"reducción de crashes/reportes"}],["$","li","mejor retención de usuarios",{"children":"mejor retención de usuarios"}]]}]}]}]}]
+13:["$","script","script-0",{"src":"/_next/static/chunks/3iq-jh1qmz05s.js","async":true}]
+14:["$","$L1f",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+9:300
+20:null
+1c:true
+9:C
+10:"$undefined"
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1b:"$undefined"
+15:"$undefined"
